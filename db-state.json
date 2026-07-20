@@ -1,0 +1,174 @@
+{
+  "parts": [
+    {
+      "id": "part_1",
+      "name": "Neumático Michelin 295/80 R22.5",
+      "sku": "MIC-295-80",
+      "category": "Llantas",
+      "stock": 6,
+      "minStock": 4,
+      "unit": "Unidades",
+      "unitCost": 450
+    },
+    {
+      "id": "part_2",
+      "name": "Filtro de Aceite Original Volvo D13",
+      "sku": "FIL-VOL-FH13",
+      "category": "Filtros",
+      "stock": 14,
+      "minStock": 6,
+      "unit": "Unidades",
+      "unitCost": 45
+    },
+    {
+      "id": "part_3",
+      "name": "Filtro de Aire Camión Scania",
+      "sku": "FIL-SCA-R",
+      "category": "Filtros",
+      "stock": 2,
+      "minStock": 6,
+      "unit": "Unidades",
+      "unitCost": 60
+    },
+    {
+      "id": "part_4",
+      "name": "Pastillas de Freno Premium Delanteras",
+      "sku": "FRE-SCA-VOL",
+      "category": "Frenos",
+      "stock": 8,
+      "minStock": 4,
+      "unit": "Juegos",
+      "unitCost": 150
+    },
+    {
+      "id": "part_5",
+      "name": "Aceite de Motor Sintético 15W40",
+      "sku": "LUB-SYN-15W40",
+      "category": "Lubricantes",
+      "stock": 35,
+      "minStock": 50,
+      "unit": "Galones",
+      "unitCost": 38
+    },
+    {
+      "id": "part_6",
+      "name": "Alternador Bosch 24V 80A",
+      "sku": "EL-BOS-24V",
+      "category": "Sistema Eléctrico",
+      "stock": 1,
+      "minStock": 2,
+      "unit": "Unidades",
+      "unitCost": 320
+    },
+    {
+      "id": "part_7",
+      "name": "Batería Heavy Duty 12V 180Ah",
+      "sku": "BAT-HD-180",
+      "category": "Sistema Eléctrico",
+      "stock": 4,
+      "minStock": 2,
+      "unit": "Unidades",
+      "unitCost": 180
+    },
+    {
+      "id": "part_8",
+      "name": "Kit Embrague Completo LUK",
+      "sku": "EMB-LUK-SCA",
+      "category": "Motor",
+      "stock": 2,
+      "minStock": 1,
+      "unit": "Kits",
+      "unitCost": 950
+    }
+  ],
+  "cabezales": [
+    {
+      "id": "cab_1",
+      "placa": "GBA-3081",
+      "brand": "Volvo",
+      "model": "FH16 Heavy Cabin",
+      "year": 2021,
+      "driver": "Carlos Martínez",
+      "odometer": 324500,
+      "status": "Activo"
+    },
+    {
+      "id": "cab_2",
+      "placa": "GBA-4921",
+      "brand": "Scania",
+      "model": "R500 V8 Streamline",
+      "year": 2022,
+      "driver": "Alejandro Pérez",
+      "odometer": 189230,
+      "status": "Activo"
+    },
+    {
+      "id": "cab_3",
+      "placa": "GBA-9022",
+      "brand": "Iveco",
+      "model": "Hi-Way Stralis 460",
+      "year": 2019,
+      "driver": "Juan Benítez",
+      "odometer": 441090,
+      "status": "Taller"
+    },
+    {
+      "id": "cab_4",
+      "placa": "GBA-7104",
+      "brand": "Kenworth",
+      "model": "T680 Tractocamión",
+      "year": 2020,
+      "driver": "Héctor Villón",
+      "odometer": 280450,
+      "status": "En Ruta"
+    }
+  ],
+  "partUsages": [
+    {
+      "id": "usage_1",
+      "partId": "part_2",
+      "partName": "Filtro de Aceite Original Volvo D13",
+      "sku": "FIL-VOL-FH13",
+      "quantity": 2,
+      "placaCabezal": "GBA-3081",
+      "driverName": "Mec. Luis Falconí",
+      "date": "2026-05-17",
+      "odometer": 322100,
+      "unitCost": 45
+    },
+    {
+      "id": "usage_2",
+      "partId": "part_4",
+      "partName": "Pastillas de Freno Premium Delanteras",
+      "sku": "FRE-SCA-VOL",
+      "quantity": 1,
+      "placaCabezal": "GBA-4921",
+      "driverName": "Mec. Lucas Torres",
+      "date": "2026-05-19",
+      "odometer": 188400,
+      "unitCost": 150
+    }
+  ],
+  "partRestocks": [
+    {
+      "id": "restock_1",
+      "partId": "part_2",
+      "partName": "Filtro de Aceite Original Volvo D13",
+      "sku": "FIL-VOL-FH13",
+      "quantity": 10,
+      "date": "2026-05-15",
+      "userFullName": "Lucas Torres (Bodeguero)",
+      "origenEntrada": "Ingreso inicial de bodega"
+    },
+    {
+      "id": "restock_2",
+      "partId": "part_5",
+      "partName": "Aceite de Motor Sintético 15W40",
+      "sku": "LUB-SYN-15W40",
+      "quantity": 15,
+      "date": "2026-05-16",
+      "userFullName": "Lucas Torres (Bodeguero)",
+      "origenEntrada": "Ingreso inicial de bodega"
+    }
+  ]
+}
