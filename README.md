@@ -36,8 +36,8 @@ npm install
 2. Configurar el archivo `.env` con las credenciales de Supabase si se desea usar base de datos en la nube:
 
 ```env
-SUPABASE_URL=tu_url_de_supabase
-SUPABASE_SERVICE_ROLE_KEY=tu_service_role_key
+SUPABASE_URL=https://mxuzhorolupceejeezuu.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=sb_secret_lmnkms39vRb6Npkqf9zUVg_QxFLFWTw
 ```
 
 3. Ejecutar el servidor de desarrollo:
